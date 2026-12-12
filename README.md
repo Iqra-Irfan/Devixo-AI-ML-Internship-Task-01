@@ -45,10 +45,15 @@ The following tools and Python libraries were used:
 Task_01_AI_ML/
 │
 ├── dataset/
-│   └── dataset.csv
+│   |── dataset.csv
+│   └── cleaned_dataset.csv
+
 │
 ├── notebook/
-│   └── Task_01_Data_Analysis.ipynb
+│   ├── Data_Cleaning.ipynb
+│   ├── Data_Inspection.ipynb
+│   ├── Data_Visualization.ipynb
+│   └── Exploratory_Data_Analysis.ipynb
 │
 ├── images/
 │   ├── visualization_01.png
